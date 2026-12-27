@@ -11,4 +11,4 @@ https://doi.org/10.5281/zenodo.23496844
 
 https://doi.org/10.5281/zenodo.23596184
 
-Recently I have figured out how Chinese LaTeX works, so I have uploaded several Algebra notes.
+Recently I have figured out how Chinese LaTeX works, so I have uploaded several Algebra notes written in Chinese.
